@@ -1,11 +1,11 @@
 {
   "West Dragon": {
-    "Value": "2.88B",
+    "Value": "2.94B",
     "Demand": "9/10",
     "Trend": "Stable"
   },
   "East Dragon": {
-    "Value": "2.4B",
+    "Value": "2.46B",
     "Demand": "9/10",
     "Trend": "Stable"
   },
@@ -45,8 +45,8 @@
     "Trend": "Stable"
   },
   "Venom": {
-    "Value": "110M",
-    "Demand": "8/10",
+    "Value": "120M",
+    "Demand": "10/10",
     "Trend": "Stable"
   },
   "Dough": {
@@ -217,66 +217,66 @@
   "Permanent Dragon Token": {
     "Value": "N/A",
     "Demand": "6/10",
-    "Trend": "Overpaid"
+    "Trend": "N/A"
   },
   "Hellfire Gas": {
     "Value": "80M",
-    "Demand": "4/10",
-    "Trend": "Stable"
+    "Demand": "5/10",
+    "Trend": "Unstable"
   },
   "Doghouse (Frame Break)": {
-    "Value": "12B",
+    "Value": "12.57B",
     "Demand": "6/10",
     "Trend": "Stable"
   },
   "Rabid Dog Blade": {
-    "Value": "23.04B",
+    "Value": "23.58B",
     "Demand": "7/10",
-    "Trend": "Stable"
+    "Trend": "Unstable"
   },
   "Dog Blade": {
-    "Value": "1.35B",
+    "Value": "1.44B",
     "Demand": "6/10",
     "Trend": "Stable"
   },
   "Fiend Yeti": {
-    "Value": "1.08B",
-    "Demand": "8/10",
+    "Value": "1.02B",
+    "Demand": "7/10",
     "Trend": "Stable"
   },
   "Galaxy Empyrean Kitsune": {
-    "Value": "10.56B",
+    "Value": "10.32B",
     "Demand": "10/10",
     "Trend": "Overpaid"
   },
   "Ember West Dragon": {
-    "Value": "7.08B",
+    "Value": "6.78B",
+    "Demand": "10/10",
+    "Trend": "Overpaid"
+  },
+  "Crimson Empyrean Kitsune": {
+    "Value": "7.26B",
     "Demand": "9/10",
     "Trend": "Overpaid"
   },
-  "Crimson Kitsune": {
-    "Value": "7.68B",
-    "Demand": "10/10",
-    "Trend": "Overpaid"
-  },
-  "Vibe (Frame Break)": {
-    "Value": "9.78B",
+  "Vibes (Frame Break)": {
+    "Value": "8.94B",
     "Demand": "6/10",
-    "Trend": "Stable"
+    "Trend": "Unstable"
   },
   "Arcsteel Magnet": {
-    "Value": "3.03B",
-    "Demand": "10/10",
+    "Value": "2.16B",
+    "Demand": "9/10",
     "Trend": "Overpaid"
   },
   "Runic Fiend": {
-    "Value": "2.01B",
+    "Value": "1.83B",
     "Demand": "10/10",
     "Trend": "Overpaid"
   },
   "Starlight Gravity": {
     "Value": "300M",
-    "Demand": "7/10",
+    "Demand": "6/10",
     "Trend": "Stable"
   },
   "Scarlet Ghost": {
@@ -290,9 +290,9 @@
     "Trend": "Stable"
   },
   "Meme-Meme": {
-    "Value": "6B",
-    "Demand": "7/10",
-    "Trend": "Stable"
+    "Value": "6.12B",
+    "Demand": "8/10",
+    "Trend": "Unstable"
   },
   "Divine Portal": {
     "Value": "1.98B",
@@ -300,13 +300,13 @@
     "Trend": "Stable"
   },
   "Parrot": {
-    "Value": "7.68B",
+    "Value": "7.26B",
     "Demand": "4/10",
     "Trend": "Stable"
   },
   "Purple Lightning": {
-    "Value": "6.06B",
-    "Demand": "8/10",
+    "Value": "6.09B",
+    "Demand": "10/10",
     "Trend": "Overpaid"
   },
   "Red Lightning": {
@@ -325,7 +325,7 @@
     "Trend": "Stable"
   },
   "Werewolf": {
-    "Value": "900M",
+    "Value": "930M",
     "Demand": "6/10",
     "Trend": "Stable"
   },
@@ -352,35 +352,140 @@
   "Dragon Token": {
     "Value": "N/A",
     "Demand": "4/10",
-    "Trend": "Overpaid"
+    "Trend": "N/A"
   },
   "Eclipse": {
     "Value": "N/A",
     "Demand": "10/10",
     "Trend": "Overpaid"
   },
+  "Super Spirit Pain": {
+    "Value": "2.76B",
+    "Demand": "8/10",
+    "Trend": "Stable"
+  },
+  "Torment Pain": {
+    "Value": "80M",
+    "Demand": "5/10",
+    "Trend": "Stable"
+  },
+  "Sadness Pain": {
+    "Value": "630M",
+    "Demand": "6/10",
+    "Trend": "Stable"
+  },
+  "Frustration Pain": {
+    "Value": "330M",
+    "Demand": "5/10",
+    "Trend": "Stable"
+  },
+  "Celestial Pain": {
+    "Value": "1.02B",
+    "Demand": "9/10",
+    "Trend": "Overpaid"
+  },
+  "Requiem Eagle": {
+    "Value": "180M",
+    "Demand": "5/10",
+    "Trend": "Stable"
+  },
+  "Glacier Eagle": {
+    "Value": "25M",
+    "Demand": "3/10",
+    "Trend": "Stable"
+  },
+  "Matrix Eagle": {
+    "Value": "300M",
+    "Demand": "6/10",
+    "Trend": "Stable"
+  },
+  "Celebration Bomb": {
+    "Value": "10M",
+    "Demand": "2/10",
+    "Trend": "Stable"
+  },
+  "Azura Bomb": {
+    "Value": "450M",
+    "Demand": "5/10",
+    "Trend": "Stable"
+  },
+  "Thermite Bomb": {
+    "Value": "390M",
+    "Demand": "5/10",
+    "Trend": "Stable"
+  },
+  "Nuclear Bomb": {
+    "Value": "420M",
+    "Demand": "5/10",
+    "Trend": "Stable"
+  },
+  "Fruit Notifier": {
+    "Value": "2.64B",
+    "Demand": "9/10",
+    "Trend": "Stable"
+  },
+  "Dark Blade": {
+    "Value": "780M",
+    "Demand": "9/10",
+    "Trend": "Stable"
+  },
+  "Mythical Scrolls": {
+    "Value": "1.11B",
+    "Demand": "4/10",
+    "Trend": "Stable"
+  },
+  "Legendary Scrolls": {
+    "Value": "510M",
+    "Demand": "3/10",
+    "Trend": "Stable"
+  },
+  "+1 Fruit Storage": {
+    "Value": "270M",
+    "Demand": "10/10",
+    "Trend": "Overpaid"
+  },
+  "2x Mastery": {
+    "Value": "300M",
+    "Demand": "10/10",
+    "Trend": "Overpaid"
+  },
+  "2x Money": {
+    "Value": "300M",
+    "Demand": "10/10",
+    "Trend": "Overpaid"
+  },
+  "2x Boss Drops": {
+    "Value": "180M",
+    "Demand": "8/10",
+    "Trend": "Overpaid"
+  },
+  "Fast Boats": {
+    "Value": "180M",
+    "Demand": "9/10",
+    "Trend": "Overpaid"
+  },
   "Permanent West Dragon": {
-    "Value": "5.64B",
+    "Value": "5.76B",
     "Demand": "9/10",
     "Trend": "Overpaid"
   },
   "Permanent East Dragon": {
-    "Value": "5.64B",
+    "Value": "5.04B",
     "Demand": "9/10",
     "Trend": "Overpaid"
   },
   "Permanent Kitsune": {
-    "Value": "4.86B",
+    "Value": "4.92B",
     "Demand": "9/10",
     "Trend": "Overpaid"
   },
   "Permanent Control": {
-    "Value": "4.86B",
+    "Value": "4.92B",
     "Demand": "7/10",
     "Trend": "Underpaid"
   },
   "Permanent Magnet": {
-    "Value": "3.96B",
+    "Value": "3.99B",
     "Demand": "6/10",
     "Trend": "Underpaid"
   },
@@ -406,8 +511,8 @@
   },
   "Permanent Venom": {
     "Value": "N/A",
-    "Demand": "8/10",
-    "Trend": "Overpaid"
+    "Demand": "N/A",
+    "Trend": "N/A"
   },
   "Permanent Dough": {
     "Value": "2.22B",
@@ -465,7 +570,7 @@
     "Trend": "Underpaid"
   },
   "Permanent Phoenix": {
-    "Value": "1.74B",
+    "Value": "1.71B",
     "Demand": "3/10",
     "Trend": "Underpaid"
   },
